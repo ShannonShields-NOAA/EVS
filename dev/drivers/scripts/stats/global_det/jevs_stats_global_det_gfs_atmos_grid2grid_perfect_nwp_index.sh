@@ -38,8 +38,8 @@ export STEP=stats
 export COMPONENT=global_det
 export RUN=atmos
 export VERIF_CASE=grid2grid
-export MODELNAME=gfs
-export REFERENCENAME=gfs_pers
+export MODELNAME=perf
+export REFERENCENAME=perf_pers
 
 export DATAROOT=/lfs/h2/emc/stmp/$USER/evs_test/$envir/tmp
 export TMPDIR=$DATAROOT
